@@ -11,7 +11,8 @@ export const portfolio = {
   firstName: "Anurag",
   location: "Mohali, Punjab, India",
   email: "anuragncc@gmail.com",
-  resumePath: "/resume.pdf",
+  phone: "9508899189",
+  resumePath: "/images/Anurag_vish_Ai.pdf",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   social: {
     github: process.env.NEXT_PUBLIC_GITHUB_URL ?? "",

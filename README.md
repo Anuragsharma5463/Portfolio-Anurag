@@ -16,8 +16,8 @@ Everything lives in `src/data/portfolio.ts` (bio, skills, projects, experience, 
 ## Social links
 Copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_GITHUB_URL`, `NEXT_PUBLIC_LINKEDIN_URL`, `NEXT_PUBLIC_SITE_URL`. On Vercel add the same names under Project → Settings → Environment Variables. Empty values hide the matching buttons. Per-project `github` / `demo` URLs are set in `portfolio.ts`; empty ones are hidden.
 
-## Add your resume
-Put your PDF at `public/resume.pdf`. The build works without it, but the Download Resume buttons will 404 until it exists.
+## Resume and contact
+The Download Resume buttons link to `public/images/Anurag_vish_Ai.pdf`. Replace that file to update the downloadable resume. Contact details, including the phone number, are maintained in `src/data/portfolio.ts`.
 
 ## Replace concept visuals with real screenshots
 Drop images into `public/images/`, then render them with `next/image` (with meaningful `alt` text) in `src/components/sections/Projects.tsx` beside or instead of `FlowDiagram`.

@@ -1,6 +1,6 @@
 "use client";
 import dynamic from "next/dynamic";
-import { Download, Github, Linkedin, Mail } from "lucide-react";
+import { Download, Github, Linkedin, Mail, Phone } from "lucide-react";
 import { portfolio } from "@/data/portfolio";
 import { LinkButton } from "@/components/ui/LinkButton";
 
@@ -15,6 +15,10 @@ export function Contact() {
         <h2 id="contact-h" className="font-display text-4xl font-semibold tracking-tight sm:text-6xl">Have an AI Challenge?<br />Let&apos;s Build Something Intelligent.</h2>
         <p className="mx-auto mt-5 max-w-xl text-slate-300">I&apos;m interested in AI/ML engineering opportunities, Generative AI applications, intelligent agents, and impactful engineering collaborations.</p>
         <p className="mt-4 font-mono text-cyan">{portfolio.email}</p>
+        <a href={`tel:${portfolio.phone}`} className="mt-2 inline-flex min-h-11 items-center gap-2 font-mono text-cyan hover:text-white">
+          <Phone size={16} aria-hidden="true" />
+          {portfolio.phone}
+        </a>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <LinkButton href={`mailto:${portfolio.email}`} variant="solid"><Mail size={16} />Send Email</LinkButton>
           {github && <LinkButton href={github} external><Github size={16} />GitHub</LinkButton>}
